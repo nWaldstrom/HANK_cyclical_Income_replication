@@ -63,4 +63,4 @@ If using the code, please cite the paper. Machine-readable citation information 
 
 ## Code license
 
-The author has yet to select a license for the original replication code. The third-party input data remain subject to the source repositories’ terms.
+The original replication code is released under the [MIT License](LICENSE), copyright © 2026 Nicolai Waldstrøm. Third-party input data remain subject to the terms of their source repositories.
