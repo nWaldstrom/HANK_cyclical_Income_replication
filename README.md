@@ -1,6 +1,6 @@
 # Aggregate Demand and the Cyclical Distribution of Income
 
-Replication package for Nicolai Waldstrøm, *Aggregate Demand and the Cyclical Distribution of Income* (November 2026 manuscript).
+Replication package for Nicolai Waldstrøm, [*Aggregate Demand and the Cyclical Distribution of Income*](https://nwaldstrom.netlify.app/files/research/HANK_Redist_nov2026.pdf) (November 2026 manuscript). [Local PDF copy](HANK_Redist_nov2026.pdf).
 
 This repository contains the sequence-space quantitative model, the empirical MPC analysis, analytical checks. The model generates the main-text and appendix figures and the quantitative decomposition table.
 
