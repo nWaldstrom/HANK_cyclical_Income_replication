@@ -1,0 +1,24 @@
+name: hank_supply
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.9
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - numba=0.62.1
+  - llvmlite=0.45.1
+  - pandas=2.3.3
+  - matplotlib=3.10.6
+  - statsmodels=0.14.5
+  - sympy=1.14.0
+  - threadpoolctl=3.5.0
+  - ipython=9.7.0
+  - ipykernel=6.31.0
+  - jupyterlab=4.4.7
+  - nbconvert=7.16.6
+  - nbclient=0.10.2
+  - nbformat=5.10.4
+  - jupyter_client=8.6.3
+  - pip
+  - pip:
+      - sequence-jacobian==1.0.0

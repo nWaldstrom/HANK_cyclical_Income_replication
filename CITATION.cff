@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the accompanying paper."
+title: "Aggregate Demand and the Cyclical Distribution of Income: Replication Package"
+type: software
+authors:
+  - family-names: "Waldstrøm"
+    given-names: "Nicolai"
+preferred-citation:
+  type: unpublished
+  title: "Aggregate Demand and the Cyclical Distribution of Income"
+  authors:
+    - family-names: "Waldstrøm"
+      given-names: "Nicolai"
+  year: 2026

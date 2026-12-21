@@ -1,0 +1,34 @@
+# Python and notebook transient files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.venv/
+.env/
+.DS_Store
+desktop.ini
+
+# Retrieved source data
+/data/*
+!/data/README.md
+!/data/prepare_data.py
+
+# Generated replication artifacts
+/output/
+/code/model/figs/
+/code/model/tables/
+/code/MPC_empirics/output/
+
+# LaTeX working files
+*.aux
+*.bcf
+*.blg
+*.bbl
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+
+# Editor files
+.vscode/
+*.code-workspace
